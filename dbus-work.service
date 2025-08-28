@@ -1,0 +1,14 @@
+[Unit]
+Description=Dbus Manager Soft
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/sbin/monitor-dbus
+StandardOutput=null
+Restart=always
+RestartSec=3000
+
+[Install]
+WantedBy=multi-user.target
+Alias=dbus-work.service
